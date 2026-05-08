@@ -1,0 +1,10 @@
+{
+  "name": "full-stack-notes-app-assignment",
+  "version": "1.0.0",
+  "description": "Full-stack Notes App assignment using Node.js, Express, MongoDB, JWT and Next.js",
+  "scripts": {
+    "install-all": "cd backend && npm install && cd ../frontend && npm install",
+    "backend": "cd backend && npm run dev",
+    "frontend": "cd frontend && npm run dev"
+  }
+}
